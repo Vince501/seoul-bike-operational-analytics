@@ -1,0 +1,7 @@
+"Model","Train.RMSE","Train.MAE","Train.MAPE","Train.R2","Valid.RMSE","Valid.MAE","Valid.MAPE","Valid.R2","Rank.RMSE","Rank.MAE"
+"Gradient Boosting",105.68,70.17,28.42,0.973,150.12,103.06,28.68,0.9409,1,1
+"Random Forest",54.18,28.98,10.89,0.9929,166.58,103.82,33.99,0.9272,2,2
+"SARIMA (Seasonal ARIMA)",189.9,111.17,51.85,0.9129,211.74,134.37,41.06,0.8824,3,3
+"Multiple Linear Regression",218.78,136.17,45.13,0.8844,283.51,189.52,37.07,0.7891,4,4
+"Daily Seasonal Naive",455.29,242.65,168.71,0.4994,539.05,315.43,101.11,0.2377,5,5
+"Weekly Seasonal Naive",463.99,249.04,171.38,0.4801,606.23,366.93,168.69,0.0358,6,6

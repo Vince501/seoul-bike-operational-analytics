@@ -1,0 +1,5 @@
+outputs/
+prescriptive_outputs/
+.RData
+.Rhistory
+.Rproj.user/
